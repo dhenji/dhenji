@@ -2,7 +2,7 @@
 
 **DevOps & Automation · Linux Enthusiast · Computer Science Student**
 
-I'm a Computer Science student focused on DevOps engineering and automation. I build things that run themselves — Bash scripts that automate Linux workflows, containerized environments with Docker Compose, and CI pipelines with GitHub Actions.
+I'm a Computer Science student focused on DevOps engineering and automation. I build things that run themselves — Bash scripts that automate Linux workflows, Go tooling that turns manual steps into commands, containerized environments with Docker Compose, and CI pipelines with GitHub Actions.
 
 My long-term goal is to grow as a DevOps engineer — where cloud infrastructure, automation, and system reliability come together.
 
@@ -10,7 +10,7 @@ My long-term goal is to grow as a DevOps engineer — where cloud infrastructure
 
 ## 🚀 DevOps & Automation Focus
 
-- **Linux & Shell Automation** — Bash/Python scripts for system monitoring, task automation, and tooling
+- **Linux & Shell Automation** — Bash/Python/Go scripts for system monitoring, task automation, and tooling
 - **Containers & Environments** — Docker and Docker Compose for reproducible, standardized dev setups
 - **Git & GitHub Workflows** — branching, collaboration, and CI with GitHub Actions
 - **Cloud Infrastructure** — the next step in my DevOps journey
@@ -23,11 +23,13 @@ My long-term goal is to grow as a DevOps engineer — where cloud infrastructure
 
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
 
 ### Containers, CI & Platforms
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Linux Mint](https://img.shields.io/badge/Linux_Mint-87CF3E?style=flat&logo=linuxmint&logoColor=black)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
