@@ -42,15 +42,6 @@ My long-term goal is to grow as a DevOps engineer — where cloud infrastructure
 
 ---
 
-## 📖 Currently Learning
-
-- **CD Practices** — extending my CI experience into automated deployments
-- **Containerization in Depth** — Docker Compose workflows, container security, and registries
-- **Cloud Foundations** — core concepts for cloud-powered infrastructure
-- **Deeper Shell Automation** — scripting patterns for Linux system tasks
-
----
-
 ## 🎯 Goals
 
 - Automate Linux workflows and infrastructure tasks end-to-end
